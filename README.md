@@ -1,0 +1,1 @@
+# Golobal-Translate-Hun-zip
